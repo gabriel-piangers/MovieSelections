@@ -1,0 +1,177 @@
+@import url("./index.css");
+
+.movie-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem 5%;
+  background-color: rgb(27, 27, 24);
+  border-radius: 16px;
+  gap: 2rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.15);
+}
+
+.movie-details-container {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.movie-section-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.movie-poster {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+  background-color: #414040;
+}
+
+.movie-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #f6f6f6;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.movie-grade {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #ffd700;
+  margin-top: 0.5rem;
+}
+
+.movie-grade-span {
+  font-weight: 700;
+  color: #ffd700;
+}
+
+.movie-section-right {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: flex-start;
+}
+
+.movie-overview {
+  font-size: 1.1rem;
+  color: #f6f6f6;
+  background-color: #414040;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.movie-genres-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.movie-genre-card {
+  background-color: #ffd700;
+  color: #222;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.flex {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.movie-date,
+.movie-runtime {
+  font-size: 1rem;
+  color: #f6f6f6;
+  background-color: #414040;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+}
+
+.movie-companies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.movie-company-card {
+  background-color: #222;
+  border-radius: 6px;
+  padding: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+  min-height: 140px;
+  min-width: 120px;
+  justify-content: center;
+}
+
+.movie-company-card img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  background-color: #414040;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.movie-company-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffd700;
+  text-align: center;
+}
+
+.movie-company-country {
+  font-size: 0.9rem;
+  color: #f6f6f6;
+  text-align: center;
+}
+
+.movie-fav-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: filter 0.2s, background 0.2s;
+}
+
+.movie-fav-btn-add {
+  background-color: #ffd700;
+  color: #222;
+}
+
+.movie-fav-btn-remove {
+  background-color: #414040;
+  color: #ffd700;
+  border: 2px solid #ffd700;
+}
+
+.movie-fav-btn:hover {
+  filter: brightness(0.9);
+}

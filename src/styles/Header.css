@@ -1,0 +1,52 @@
+@import url("./index.css");
+
+:root {
+  --header-color: rgb(43, 42, 39);
+}
+
+.std-header {
+  width: 100%;
+  height: 80px;
+  background-color: var(--header-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 2rem;
+}
+
+.header-logo {
+  height: 100%;
+  cursor: pointer;
+}
+
+.header-search-form {
+  width: 50%;
+  display: flex;
+  gap: 1rem;
+}
+
+.header-search-input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  box-shadow: inset -1px -1px 8px rgba(0, 0,0,0.25);
+  border-radius: 16px;
+  background-color: var(--bg-color);
+  cursor: pointer;
+}
+
+.header-search-submit {
+  color: black;
+  background-color: #ffd700;
+  padding: 0.5rem 1rem;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.header-search-submit:hover {
+    filter: brightness(0.9);
+}
+
+.header-fav {
+  background-color: var(--header-color);
+  cursor: pointer;
+}

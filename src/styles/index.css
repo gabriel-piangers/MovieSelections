@@ -1,0 +1,28 @@
+* {
+  padding: 0;
+  border: none;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  color: white;
+}
+
+:root {
+  --bg-color: #414040;
+}
+
+body {
+  background-color: var(--bg-color);
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.std-section {  
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 2rem 5%;
+}
