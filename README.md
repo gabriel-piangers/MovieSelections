@@ -1,12 +1,55 @@
-# React + Vite
+# IMDB React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Esta aplicação permite buscar filmes, visualizar detalhes e gerenciar uma lista de favoritos utilizando a API do TMDB. Desenvolvida com React + Vite.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Busca de filmes por nome
+- Paginação dos resultados
+- Visualização de detalhes completos do filme
+- Adição/remoção de filmes aos favoritos
+- Persistência dos favoritos no localStorage
+- Indicadores de carregamento e tratamento de erros
 
-## Expanding the ESLint configuration
+## Pré-requisitos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [Node.js](https://nodejs.org/) (versão 18 ou superior recomendada)
+- [npm](https://www.npmjs.com/) ou [yarn](https://yarnpkg.com/)
+
+## Passo a passo para rodar localmente
+
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/gabriel-piangers/MovieSelections.git
+cd MovieSelections
+```
+
+### 2. Instale as dependências
+
+```bash
+npm install
+# ou
+yarn install
+```
+
+### 3. Configure as variáveis de ambiente
+
+Crie um arquivo `.env` na raiz do projeto com as seguintes variáveis (exemplo):
+
+```properties
+VITE_API_URL=https://api.themoviedb.org/3
+VITE_API_TOKEN=SEU_TOKEN_TMDB
+VITE_IMAGE_BASE_URL=https://image.tmdb.org/t/p/
+```
+
+> **Observação:**  
+> Para obter o `VITE_API_TOKEN`, crie uma conta gratuita no [TMDB](https://www.themoviedb.org/) e gere um token de acesso.
+
+### 4. Rode o projeto em modo desenvolvimento
+
+```bash
+npm run dev
+# ou
+yarn dev
+```
